@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Yeldos 👋
 
-<!--
-**Eldos123/Eldos123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Automation Engineer from Astana, Kazakhstan. 5 years testing business-critical telecom systems: billing, payments, number portability.
 
-Here are some ideas to get you started:
+**Stack:** Python · Pytest · Playwright · HTTPX · Pydantic · Allure · GitHub Actions · SQL · Postman · BugBug
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- [autotests-api](https://github.com/Eldos123/autotests-api): REST API test framework: API clients, Pydantic schema validation, fixtures, Faker test data, Allure, Swagger coverage, CI
+- [autotests-ui](https://github.com/Eldos123/autotests-ui): UI test framework on Playwright: Page Object + Page Component, multi-browser, Allure, UI coverage, CI
+
+**AI in testing:** I work with Claude connected to BugBug via MCP to analyse and maintain E2E tests, and built a local helper app that injects test data into BugBug runs, so the AI never sees the values.
+
+📫 [LinkedIn](https://www.linkedin.com/in/yeldos-tokshalov-348324228/)
